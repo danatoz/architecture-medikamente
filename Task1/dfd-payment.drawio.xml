@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1000" dy="500" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <!-- External Entities -->
+        <mxCell id="2" value="Пациент" style="rounded=1;fillColor=#083F75;fontColor=#ffffff;arcSize=10;strokeColor=#052a50;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="50" width="200" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="3" value="Кассир" style="rounded=1;fillColor=#083F75;fontColor=#ffffff;arcSize=10;strokeColor=#052a50;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="250" width="200" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="Бухгалтер" style="rounded=1;fillColor=#083F75;fontColor=#ffffff;arcSize=10;strokeColor=#052a50;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="480" width="200" height="80" as="geometry"/>
+        </mxCell>
+        <!-- Processes -->
+        <mxCell id="5" value="P1. Приём оплаты" style="ellipse;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#083F75;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="350" y="120" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="6" value="P2. Формирование чека" style="ellipse;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#083F75;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="350" y="300" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="7" value="P3. Передача в 1С" style="ellipse;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#083F75;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="350" y="480" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <!-- Data Stores -->
+        <mxCell id="8" value="D1. Excel-файл учёта платежей" style="shape=rect;fillColor=none;strokeColor=#666666;dashed=1;fontColor=#333333;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="50" width="200" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="9" value="D2. 1С:Бухгалтерия предприятия" style="shape=rect;fillColor=none;strokeColor=#666666;dashed=1;fontColor=#333333;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="250" width="200" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" value="D3. ККМ&lt;br&gt;(Контрольно-кассовая машина)" style="shape=rect;fillColor=none;strokeColor=#666666;dashed=1;fontColor=#333333;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="480" width="200" height="100" as="geometry"/>
+        </mxCell>
+        <!-- Data Flows -->
+        <mxCell id="11" value="Наличные/карта" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" edge="1" parent="1" source="2" target="3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="12" value="Сумма, услуга, пациент" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" edge="1" parent="1" source="3" target="5">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="13" value="ФИО пациента, сумма,&lt;br&gt;дата, услуга" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" edge="1" parent="1" source="5" target="8">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="14" value="Данные платежа" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" edge="1" parent="1" source="5" target="6">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="15" value="Сумма, услуга&lt;br&gt;(TCP/IP, OLE)" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" edge="1" parent="1" source="6" target="10">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="16" value="Подтверждение фискализации" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" edge="1" parent="1" source="10" target="6">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="17" value="Чек" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" edge="1" parent="1" source="6" target="3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="18" value="Данные платежа" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" edge="1" parent="1" source="7" target="9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="19" value="Проверка и разноска" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" edge="1" parent="1" source="4" target="9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="20" value="Отчёт о платежах за день" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" edge="1" parent="1" source="5" target="9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

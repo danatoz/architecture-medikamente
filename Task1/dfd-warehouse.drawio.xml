@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="0">
+    <mxGraphModel dx="1369" dy="1132" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=1;fillColor=#083F75;fontColor=#ffffff;arcSize=10;strokeColor=#052a50;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" value="Сотрудник склада" vertex="1">
+          <mxGeometry height="80" width="200" x="50" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;fillColor=#083F75;fontColor=#ffffff;arcSize=10;strokeColor=#052a50;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" value="Врач" vertex="1">
+          <mxGeometry height="80" width="200" x="50" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="ellipse;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#083F75;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" value="P1. Учёт ТМЦ" vertex="1">
+          <mxGeometry height="60" width="160" x="382" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="ellipse;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#083F75;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" value="P2. Закупка оборудования" vertex="1">
+          <mxGeometry height="60" width="160" x="382" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="ellipse;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#083F75;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" value="P3. Списание материалов" vertex="1">
+          <mxGeometry height="60" width="160" x="382" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="shape=rect;fillColor=none;strokeColor=#666666;dashed=1;fontColor=#333333;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" value="D1. 1С:Торговля и склад" vertex="1">
+          <mxGeometry height="100" width="200" x="682" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="shape=rect;fillColor=none;strokeColor=#666666;dashed=1;fontColor=#333333;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" value="D2. 1С:Бухгалтерия предприятия" vertex="1">
+          <mxGeometry height="100" width="200" x="682" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="9" edge="1" parent="1" source="2" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" target="4" value="Приход/расход ТМЦ">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="10" edge="1" parent="1" source="4" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" target="7" value="Остатки, движения">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" edge="1" parent="1" source="3" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" target="5" value="Заявка на оборудование&lt;br&gt;/материалы">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" edge="1" parent="1" source="5" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" target="7" value="Заказы поставщикам">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="13" edge="1" parent="1" source="2" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" target="6" value="Акты списания">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="14" edge="1" parent="1" source="6" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" target="7" value="Списание ТМЦ">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="15" edge="1" parent="1" source="7" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" target="8" value="Данные для бухгалтерии (OLE)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
