@@ -1,0 +1,63 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="0">
+    <mxGraphModel dx="803" dy="663" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=1;fillColor=#083F75;fontColor=#ffffff;arcSize=10;strokeColor=#052a50;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" value="Пациент" vertex="1">
+          <mxGeometry height="80" width="200" x="50" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;fillColor=#083F75;fontColor=#ffffff;arcSize=10;strokeColor=#052a50;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" value="Сотрудник ресепшена" vertex="1">
+          <mxGeometry height="80" width="200" x="50" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="ellipse;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#083F75;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" value="P1. Регистрация пациента" vertex="1">
+          <mxGeometry height="60" width="160" x="474" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="ellipse;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#083F75;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" value="P2. Запись к специалисту" vertex="1">
+          <mxGeometry height="60" width="160" x="474" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="shape=rect;fillColor=none;strokeColor=#666666;dashed=1;fontColor=#333333;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" value="D1. Excel-файл &quot;Patients&quot;&lt;br&gt;(список пациентов)" vertex="1">
+          <mxGeometry height="100" width="200" x="774" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="shape=rect;fillColor=none;strokeColor=#666666;dashed=1;fontColor=#333333;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" value="D2. Excel-файл &quot;Journal-Doctor-FIO&quot;&lt;br&gt;(журнал записи)" vertex="1">
+          <mxGeometry height="100" width="200" x="774" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="shape=rect;fillColor=none;strokeColor=#666666;dashed=1;fontColor=#333333;fontSize=12;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;" value="D3. Файловый сервер&lt;br&gt;(сканы документов)" vertex="1">
+          <mxGeometry height="100" width="200" x="774" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="9" edge="1" parent="1" source="2" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" target="4" value="ФИО, дата рождения,&lt;br&gt;телефон, email, адрес,&lt;br&gt;паспортные данные">
+          <mxGeometry relative="1" x="0.1966" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" edge="1" parent="1" source="4" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" target="6" value="ФИО, дата рождения,&lt;br&gt;телефон, email">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" edge="1" parent="1" source="4" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" target="8" value="Сканы паспорта,&lt;br&gt;договора, согласия">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" edge="1" parent="1" source="3" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" target="4" value="Ввод данных пациента">
+          <mxGeometry relative="1" x="-0.3494" y="-10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="13" edge="1" parent="1" source="4" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" target="3" value="Подтверждение регистрации">
+          <mxGeometry relative="1" x="0.3602" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="14" edge="1" parent="1" source="3" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" target="5" value="Выбор специалиста и времени">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="15" edge="1" parent="1" source="5" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" target="7" value="ФИО, дата, время,&lt;br&gt;специалист">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16" edge="1" parent="1" source="5" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;startArrow=none;fontSize=11;align=center;verticalAlign=middle;" target="3" value="Подтверждение записи">
+          <mxGeometry relative="1" x="-0.3675" y="-10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
